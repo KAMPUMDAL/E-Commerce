@@ -1,64 +1,38 @@
 # E-Commerce
 
-A full-stack e-commerce web application built as a portfolio project, featuring product browsing, cart management, checkout flow, and order tracking.
+A shopping app with a product list, cart, checkout, order history and shipment tracking. Built while following the SuperSimpleDev React course.
 
-## Overview
+**From the course:** the backend and the overall design.
+**Mine:** cleaned up the code, added the test script, and wrote this README with screenshots.
+**Not done yet:** product search.
 
-This project recreates a simplified online shopping experience — users can browse products, add items to their cart, review and adjust their order at checkout, and view past orders. It's built to practice full-stack development with a React frontend and a Node/Express backend.
+**Tech:** React, Vite, React Router, Node.js, Express, SQLite, Vitest
 
-## About This Project
+## Run it
 
-Built as a hands-on learning project to strengthen full-stack development skills, with custom debugging, UI adjustments, and ongoing feature additions beyond the original tutorial scope.
+Start the backend first:
 
-## Tech Stack
+    cd ecommerce-backend
+    npm install
+    npm start
 
-**Frontend**
-- React
-- Vite
-- React Router
+Then, in a second terminal:
 
-**Backend**
-- Node.js
-- Express
-- SQLite
+    cd ecommerce-project
+    npm install
+    npm run dev
 
-## Features
+Open http://localhost:5173/
 
-- Browse and search products
-- Add, update, and remove items from cart
-- Checkout with delivery date and shipping options
-- Order summary with tax and total calculation
-- Order history / tracking page
+## Tests
 
-## Getting Started
+    cd ecommerce-project
+    npm test -- --run
 
-### Prerequisites
-- Node.js installed
+5 tests pass across 3 files.
 
-### Installation
+## Screenshots
 
-```bash
-git clone https://github.com/KAMPUMDAL/E-Commerce.git
-cd E-Commerce/ecommerce-project
-npm install
-```
-
-### Running the app
-
-Frontend (Vite dev server):
-```bash
-npm run dev
-```
-
-Then open `http://localhost:5173/` in your browser.
-
-Backend:
-```bash
-cd ../ecommerce-backend
-npm install
-npm start
-```
-
-## Project Status
-
-Actively in development — currently working on checkout flow, cart updates, and bug fixes.
+![Home page](docs/home.png)
+![Checkout](docs/checkout.png)
+![Orders](docs/orders.png)
